@@ -52,8 +52,8 @@
     
     <div class="container hero-container">
       <div class="hero-content">
-        <h1>CRM magic that makes inboxes <span>happy</span></h1>
-        <p class="hero-tagline">We're a boutique agency of Iterable experts obsessed with lifecycle marketing. From fractional support to full-team firepower, we help brands build email programs that actually work.</p>
+        <h1>More ideas than <span>hours</span>?</h1>
+        <p class="hero-tagline">We're the senior CRM team that closes the gap. Iterable experts, from fractional support to a full team.</p>
         <!-- <h1>When retention needs <span>rescuing</span></h1>
         <h1>When automations needs <span>something</span></h1>
         <h1>When campaigns needs <span>built</span></h1>
@@ -483,7 +483,7 @@
     </div>
     <div class="container">
       <div class="cta-content">
-        <h2>Ready to rescue your email program?</h2>
+        <h2>Ready to build?</h2>
         <p>Let's chat about your CRM goals. No pressure, no jargon—just a conversation about what's possible.</p>
         
         <div class="cta-form-wrapper">
@@ -496,6 +496,9 @@
             </div>
             <div class="form-field">
               <input type="email" id="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="form-field">
+              <textarea id="notes" name="notes" rows="3" placeholder="What are you working on? (optional)"></textarea>
             </div>
             <!-- Honeypot field - invisible to humans, bots will fill it -->
             <div class="form-field-hp" aria-hidden="true">
@@ -524,6 +527,7 @@
         name: document.getElementById('name').value,
         company: document.getElementById('company').value,
         email: document.getElementById('email').value,
+        notes: document.getElementById('notes').value,
         source: 'Form: Homepage CTA'
       };
       

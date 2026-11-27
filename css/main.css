@@ -1393,7 +1393,8 @@ footer {
   min-width: 350px;
 }
 
-.form-field input {
+.form-field input,
+.form-field textarea {
   width: 100%;
   padding: .8rem 1.25rem;
   border: 2px solid var(--surface);
@@ -1405,11 +1406,21 @@ footer {
   transition: all 0.2s;
 }
 
-.form-field input::placeholder {
+.form-field textarea {
+  display: block;
+  border-radius: 24px;
+  resize: vertical;
+  min-height: 6rem;
+  line-height: 1.5;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
   color: var(--text-light);
 }
 
-.form-field input:focus {
+.form-field input:focus,
+.form-field textarea:focus {
   outline: none;
   border-color: var(--text);
   box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
