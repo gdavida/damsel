@@ -627,9 +627,12 @@
       </div>
       
       <div class="footer-bottom">
-        <p>© 2025 Damsel Agency LLC. All rights reserved. Made with 💌 and lots of caffeine.<br><a href="/privacy.html">Privacy Policy</a></p>
+        <p>© <span class="footer-year">2026</span> Damsel Agency LLC. All rights reserved. Made with 💌 and lots of caffeine.<br><a href="/privacy.html">Privacy Policy</a></p>
       </div>
     </div>
   </footer>
+  <script>
+    document.querySelectorAll('.footer-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  </script>
 </body>
 </html>
