@@ -894,48 +894,53 @@ nav {
   opacity: 0.8;
 }
 
-/* ================================
-   OTHER PLATFORMS SECTION
-   ================================ */
-.other-platforms {
-  padding: 5rem 0;
-  background: var(--background);
+/* Also fluent in (compact strip at the bottom of the Iterable section) */
+.also-fluent {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 2px dashed rgba(44, 62, 80, 0.35);
 }
 
-.other-platforms-grid {
+.also-fluent-title {
+  font-size: 1.4rem;
+  margin-bottom: 0.35rem;
+  color: var(--text);
+}
+
+.platforms .also-fluent-subtitle {
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.also-fluent-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  max-width: 960px;
-  margin: 0 auto;
+  gap: 1rem;
 }
 
-.other-platform-card {
+.also-fluent-card {
   background: var(--surface);
-  border: 3px solid var(--text);
-  border-radius: 24px;
-  padding: 1.75rem 1.5rem;
+  border: 2px solid var(--text);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
   text-align: center;
-  transition: all 0.3s;
 }
 
-.other-platform-card:hover {
-  transform: translateY(-5px) rotate(-1deg);
-  box-shadow: 8px 8px 0 var(--text);
+.also-fluent-card h4 {
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
 }
 
-.other-platform-name {
-  font-size: 1.3rem;
-  margin-bottom: 0.5rem;
-}
-
-.other-platform-description {
-  font-size: 0.9rem;
+.platforms .also-fluent-card p {
+  font-size: 0.8rem;
+  line-height: 1.45;
   color: var(--text-light);
+  margin-bottom: 0;
+  opacity: 1;
 }
 
 @media (max-width: 768px) {
-  .other-platforms-grid {
+  .also-fluent-grid {
     grid-template-columns: 1fr;
   }
 }
