@@ -894,11 +894,20 @@ nav {
   opacity: 0.8;
 }
 
-/* Also fluent in (compact strip at the bottom of the Iterable section) */
+/* Also fluent in (lighter band at the bottom of the Iterable section) */
+.platforms:has(.also-fluent) {
+  padding-bottom: 0;
+}
+
 .also-fluent {
-  margin-top: 3.5rem;
-  padding-top: 2.5rem;
-  border-top: 2px dashed rgba(44, 62, 80, 0.35);
+  margin-top: 5rem;
+  padding: 3rem 2rem 3.5rem;
+  background: #B5EAE6;
+}
+
+.also-fluent-inner {
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 .also-fluent-title {
