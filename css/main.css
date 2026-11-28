@@ -894,22 +894,6 @@ nav {
   opacity: 0.8;
 }
 
-/* Intro statement under the hero */
-.intro-band {
-  padding: 3.5rem 0;
-  background: var(--surface);
-  text-align: center;
-  border-bottom: 3px solid var(--text);
-}
-
-.intro-band p {
-  max-width: 820px;
-  margin: 0 auto;
-  font-size: 1.3rem;
-  line-height: 1.6;
-  color: var(--text);
-}
-
 /* Other platforms (lighter teal band, lower on the page) */
 .also-fluent {
   padding: 3rem 2rem 3.5rem;
