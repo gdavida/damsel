@@ -257,9 +257,11 @@ nav {
 
 .hero-container {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: 1fr;
   gap: 4rem;
   align-items: center;
+  text-align: center;
+  justify-items: center;
 }
 
 .hero-content h1 {
@@ -289,8 +291,12 @@ nav {
 .hero-tagline {
   font-size: 1.3rem;
   color: var(--text-light);
-  margin-bottom: 2rem;
+  margin: 0 auto 2rem;
   max-width: 540px;
+}
+
+.hero-ctas {
+  justify-content: center;
 }
 
 .hero-badges {
@@ -853,7 +859,7 @@ nav {
   border-radius: 100px;
   border: 3px solid var(--text);
   box-shadow: 6px 6px 0 var(--text);
-  margin-bottom: 2rem;
+  margin-bottom: 0;
 }
 
 .platform-logo img {
