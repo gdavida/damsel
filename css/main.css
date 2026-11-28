@@ -895,6 +895,56 @@ nav {
 }
 
 /* ================================
+   OTHER PLATFORMS SECTION
+   ================================ */
+.other-platforms {
+  padding: 5rem 0;
+  background: var(--background);
+}
+
+.other-platforms-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.other-platform-card {
+  background: var(--surface);
+  border: 3px solid var(--text);
+  border-radius: 24px;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.other-platform-card:hover {
+  transform: translateY(-5px) rotate(-1deg);
+  box-shadow: 8px 8px 0 var(--text);
+}
+
+.other-platform-name {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.other-platform-description {
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 1024px) {
+  .other-platforms-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .other-platforms-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================================
    CASE STUDIES SECTION
    ================================ */
 .case-studies {
