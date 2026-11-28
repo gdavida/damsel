@@ -894,15 +894,27 @@ nav {
   opacity: 0.8;
 }
 
-/* Also fluent in (lighter band at the bottom of the Iterable section) */
-.platforms:has(.also-fluent) {
-  padding-bottom: 0;
+/* Intro statement under the hero */
+.intro-band {
+  padding: 3.5rem 0;
+  background: var(--surface);
+  text-align: center;
+  border-bottom: 3px solid var(--text);
 }
 
+.intro-band p {
+  max-width: 820px;
+  margin: 0 auto;
+  font-size: 1.3rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+/* Other platforms (lighter teal band, lower on the page) */
 .also-fluent {
-  margin-top: 5rem;
   padding: 3rem 2rem 3.5rem;
   background: #B5EAE6;
+  text-align: center;
 }
 
 .also-fluent-inner {
@@ -916,9 +928,10 @@ nav {
   color: var(--text);
 }
 
-.platforms .also-fluent-subtitle {
+.also-fluent .also-fluent-subtitle {
   font-size: 0.95rem;
   margin-bottom: 1.5rem;
+  color: var(--text);
 }
 
 .also-fluent-grid {
@@ -940,7 +953,7 @@ nav {
   margin-bottom: 0.25rem;
 }
 
-.platforms .also-fluent-card p {
+.also-fluent .also-fluent-card p {
   font-size: 0.8rem;
   line-height: 1.45;
   color: var(--text-light);
