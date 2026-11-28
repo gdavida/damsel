@@ -904,8 +904,10 @@ nav {
 
 .other-platforms-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
 }
 
 .other-platform-card {
@@ -932,13 +934,7 @@ nav {
   color: var(--text-light);
 }
 
-@media (max-width: 1024px) {
-  .other-platforms-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .other-platforms-grid {
     grid-template-columns: 1fr;
   }
